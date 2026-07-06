@@ -1,0 +1,13 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.tmp
+*~
+
+# local env / secrets
+.env
+*.local
+
+# python caches if any scripts added later
+__pycache__/
+*.pyc
